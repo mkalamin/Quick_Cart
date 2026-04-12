@@ -21,19 +21,19 @@
       </tr>
     </thead>
     <tbody>
-  @foreach($puddingBox as $pudding) 
+  @foreach($categories as $cat) 
 
       <tr>
-        <th scope="row">{{$pudding->id}}</th>
-        <td>{{ $pudding->name }}</td>
-        <td>{{ $pudding->address }}</td>
-        <td>{{ $pudding->phone }}</td>
-        <td>{{ $pudding->description }}</td>
-        <td>{{ $pudding->status }}</td>
+        <th scope="row">{{$cat->id}}</th>
+        <td>{{ $cat->name }}</td>
+        <td>{{ $cat->address }}</td>
+        <td>{{ $cat->phone }}</td>
+        <td>{{ $cat->description }}</td>
+        <td>{{ $cat->status }}</td>
         <td>
-          <a href="{{route('category.view',$pudding->id)}}" class="btn btn-primary">View</a>
+          <a href="{{route('category.view',$cat->id)}}" class="btn btn-primary">View</a>
           <a href="" class="btn btn-warning">Edit</a>
-          <a href="{{route('category.delete',$pudding->id)}} " class="btn btn-danger">Delete</a>
+          <a href="{{route('category.delete',$cat->id)}} " class="btn btn-danger">Delete</a>
         </td>
       </tr>
 

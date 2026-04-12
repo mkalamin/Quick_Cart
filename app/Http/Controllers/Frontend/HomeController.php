@@ -10,8 +10,8 @@ use App\Models\Product;
 class HomeController extends Controller
 {
     public function home(){
-        $categories = Category::get()->take(8);
-        $products = Product::all();
-        return view('frontend.master',compact('categories','products'));
+       
+    $categories = Category::all();
+        return view('frontend.pages.home',compact('categories'));
     }
 }
